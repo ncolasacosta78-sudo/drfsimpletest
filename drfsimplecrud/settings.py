@@ -147,6 +147,7 @@ if not DEBUG:
 
 import os
 
+
 # Esto es para que Django sepa dónde guardar los archivos estáticos en el servidor
 STATIC_URL = '/static/'
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
